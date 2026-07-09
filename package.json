@@ -74,7 +74,7 @@
     "express-session": "^1.18.1",
     "firebase": "^12.0.0",
     "firebase-admin": "^13.6.1",
-    "firebase-tools": "^15.5.1",
+    "firebase-tools": "^15.23.0",
     "framer-motion": "^11.13.1",
     "google-auth-library": "^10.2.0",
     "googleapis": "^148.0.0",
